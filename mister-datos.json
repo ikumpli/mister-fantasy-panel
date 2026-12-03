@@ -77,7 +77,7 @@
       null,
       null,
       null,
-      null,
+      2,
       null,
       null,
       null,
@@ -117,7 +117,7 @@
       null,
       null,
       null,
-      null,
+      10,
       null,
       null,
       null,
@@ -157,7 +157,7 @@
       null,
       null,
       null,
-      null,
+      16,
       null,
       null,
       null,
@@ -197,7 +197,7 @@
       null,
       null,
       null,
-      null,
+      6,
       null,
       null,
       null,
@@ -237,7 +237,7 @@
       null,
       null,
       null,
-      null,
+      25,
       null,
       null,
       null,
@@ -277,7 +277,7 @@
       null,
       null,
       null,
-      null,
+      0,
       null,
       null,
       null,
@@ -317,7 +317,7 @@
       null,
       null,
       null,
-      null,
+      6,
       null,
       null,
       null,
@@ -357,7 +357,7 @@
       null,
       null,
       null,
-      null,
+      9,
       null,
       null,
       null,
@@ -397,7 +397,7 @@
       null,
       null,
       null,
-      null,
+      8,
       null,
       null,
       null,
@@ -437,7 +437,7 @@
       null,
       null,
       null,
-      null,
+      2,
       null,
       null,
       null,
@@ -457,7 +457,7 @@
   },
   "sync": {
     "source": "Mister Fantasy",
-    "lastSuccessfulSync": "2026-12-02T05:46:57.582Z",
+    "lastSuccessfulSync": "2026-12-03T10:11:25.849Z",
     "rounds": {
       "1": {
         "gameweekId": "3968",
@@ -514,6 +514,10 @@
       "14": {
         "gameweekId": "4055",
         "status": "closed"
+      },
+      "23": {
+        "gameweekId": "4064",
+        "status": "pending"
       }
     }
   }
